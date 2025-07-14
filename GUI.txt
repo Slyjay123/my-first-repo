@@ -1,0 +1,1 @@
+clickBnt = Button(root, text = "click Me",background = "light gray", activebackground = "green")
